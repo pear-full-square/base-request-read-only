@@ -1,6 +1,6 @@
 # base-request-read-only
 
-The read-only request engine; for now its request record alone: a command done, recorded in a plane's done.
+The request record: a command done, recorded in a plane's done.
 
 A command done, before a runtime ran or by it, is written down as a
 request is: its command, its form, its processing, what it returned. A
